@@ -1,0 +1,21 @@
+name = "OAIFourExp"
+defaultTargets = ["OAI", "OAIDiazBridge"]
+
+[leanOptions]
+autoImplicit = false
+
+# Diaz's library at the commit the port was built against; it pins Mathlib v4.36.0.
+[[require]]
+name = "Diaz"
+git = "https://github.com/carlok/diaz-modulus-lean.git"
+rev = "f3e3eec0ebb6d6fbcee448bf7391694f316a1720"
+
+# The 4,806 modules of openai/math (0a7d702) that the four exponentials theorem imports.
+[[lean_lib]]
+name = "OAI"
+globs = ["OAI.+"]
+
+# Diaz's modulus conjecture from OpenAI's four exponentials theorem.
+[[lean_lib]]
+name = "OAIDiazBridge"
+roots = ["OAIDiazBridge.Unconditional"]
