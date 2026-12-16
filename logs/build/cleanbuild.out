@@ -1,0 +1,11 @@
+START cache 03:18:36
+END cache rc=0 3s: Already decompressed 9117 file(s)
+START projective 03:18:39
+END projective rc=0 995s: Build completed successfully (9929 jobs).
+START omega 03:35:14
+END omega rc=0 2632s: Build completed successfully (9619 jobs).
+START all 04:19:06
+END all rc=0 1143s: Build completed successfully (27886 jobs).
+info: OAIDiazBridge/Unconditional.lean:64:0: 'OAIDiazBridge.diazModulusConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (27886 jobs).
+CLEAN_DONE

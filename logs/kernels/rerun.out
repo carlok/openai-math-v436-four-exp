@@ -1,0 +1,12 @@
+compile rc=0
+START export 21:00:34
+END rc=0 352s: {"def":{"all":[5819784],"hints":{"regular":19},"levelParams":[],"name":5819784,"safety":"safe","type":166546748,"value":171277994}}
+0136290134 Dec 15 21:06 /root/replay
+START leche-verified 21:06:26
+END rc=0 1427s: con-leche: accepted 952366 declarations (--verified)
+START leche-trusted 21:30:13
+Terminated
+END rc=143 74s: con-leche: 66 projection functions of non-direct structure-likes rewritten to recursor form
+START con-ron 21:31:27
+END rc=0 10486s: con-ron: accepted 952366 declarations (--verified)
+RERUN_DONE

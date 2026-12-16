@@ -22,7 +22,9 @@ The mathematics is OpenAI's. Nothing here reviews their paper.
 | Source scan | no `sorry`, `axiom`, `native_decide` or `maxHeartbeats` beyond OpenAI's own counts, file by file |
 | [`OAIDiazBridge/Unconditional.lean`](OAIDiazBridge/Unconditional.lean) | compiles; standard axioms only |
 | con-leche `--verified` on the full export (952,366 declarations) | accepted |
-| con-ron, lean4lean, Lean `--paranoid` | RESULTS_PENDING |
+| con-ron `--verified` on the same export | accepted |
+| lean4lean | no verdict: stops with "deep recursion detected" at `EngineScales.assemblyStep` (OpenAI's text, unpatched; a large `scl` arithmetic proof that Lean accepts) |
+| Lean `leanchecker --paranoid` | no verdict: killed for memory after 2 h 35 min, alone on a 256 GB machine |
 
 The export is from `lean4export` 3.1.0, run on the bridge module, so it covers Mathlib, Diaz and every OpenAI module
 the proof uses.
@@ -34,8 +36,10 @@ The other 4,365 are byte for byte OpenAI's. The statement files at the top of th
 `MixedTate/Four`, `Proofs/JointPeriods`) are unchanged.
 
 One patch is not about the version: in `Geo/QC/DirectImage.lean`, one proof line in `IsSlice.homeo` reads
-`(comm p _).trans rfl`. Lean accepts the original; con-leche and con-ron reject it, because they type a `have` by its
-value ([leanprover/con-leche#25](https://github.com/leanprover/con-leche/issues/25)).
+`(comm p _).trans rfl`. Lean accepts the original. The con-leche and con-ron binaries shipped with the v4.36.0
+toolchain reject it, because they type a `have` by its value
+([leanprover/con-leche#25](https://github.com/leanprover/con-leche/issues/25)); con-leche master (`61dd3ab`,
+15 December 2026) accepts it.
 
 ## Building
 
@@ -44,9 +48,10 @@ lake exe cache get
 lake build
 ```
 
-Two modules need a large machine: `Deep/Weil/PPOmegaAction` peaks at about 167 GB of memory (52 minutes) and
-`Deep/Weil/PPProjective` at about 116 GB. Everything else builds in a few GB per job. Our build ran on a rented
-32-core, 256 GB machine.
+Two modules need a large machine: `Deep/Absolute/PPOmegaAction` peaks at about 167 GB of memory (52 minutes) and
+`Deep/Absolute/PPProjective` at about 116 GB. Everything else builds in a few GB per job. Our clean build of this repository, from a fresh clone, ran on
+a rented 32-core, 256 GB machine on 16 December 2026: PPProjective 17 min, PPOmegaAction 44 min, the rest 19 min, all
+with return code 0 ([`logs/build/`](logs/build/)). The kernel logs are in [`logs/kernels/`](logs/kernels/).
 
 ## Who did this
 

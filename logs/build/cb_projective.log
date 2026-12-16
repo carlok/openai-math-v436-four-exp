@@ -1,0 +1,790 @@
+⚠ [4979/5479] Replayed OAI.NumberTheory.Transcendence.Deep.Fontaine.Principal
+warning: OAI/NumberTheory/Transcendence/Deep/Fontaine/Principal.lean:115:13: `IsAdicComplete.le_jacobson_bot` has been deprecated: Use `IsAdicComplete.le_jacobson` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] (I : Ideal R) [IsAdicComplete I R], I ≤ Ring.jacobson R
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] (I : Ideal R) [IsAdicComplete I R], I ≤ ⊥.jacobson
+warning: OAI/NumberTheory/Transcendence/Deep/Fontaine/Principal.lean:116:14: `Ideal.mem_jacobson_bot` has been deprecated: Use `Ring.mem_jacobson_iff` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommRing R] {x : R}, x ∈ Ring.jacobson R ↔ ∀ (y : R), IsUnit (x * y + 1)
+instead of
+  ∀ {R : Type u} [inst : CommRing R] {x : R}, x ∈ ⊥.jacobson ↔ ∀ (y : R), IsUnit (x * y + 1)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mem_jacobson_bot` to `Ring.mem_jacobson_iff x`).
+⚠ [7157/7495] Replayed OAI.NumberTheory.Transcendence.Arith.Local.Action
+warning: OAI/NumberTheory/Transcendence/Arith/Local/Action.lean:415:20: `HasEnoughRootsOfUnity.exists_primitiveRoot` has been deprecated: Use `HasEnoughRootsOfUnity.exists_isPrimitiveRoot` instead
+
+Hint: Replace the deprecated name:
+  HasEnoughRootsOfUnity.exists_p̵i̲s̲P̲rimitiveRoot
+⚠ [7255/7495] Replayed OAI.NumberTheory.Transcendence.Deep.Fontaine.Plus
+warning: OAI/NumberTheory/Transcendence/Deep/Fontaine/Plus.lean:169:19: `HasEnoughRootsOfUnity.exists_primitiveRoot` has been deprecated: Use `HasEnoughRootsOfUnity.exists_isPrimitiveRoot` instead
+
+Hint: Replace the deprecated name:
+  HasEnoughRootsOfUnity.exists_p̵i̲s̲P̲rimitiveRoot
+⚠ [7273/7495] Replayed OAI.NumberTheory.Transcendence.Geo.Topos.OverSite
+warning: OAI/NumberTheory/Transcendence/Geo/Topos/OverSite.lean:119:17: This simp argument is unused:
+  pullback.lift_fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, d]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OAI/NumberTheory/Transcendence/Geo/Topos/OverSite.lean:120:17: This simp argument is unused:
+  pullback.lift_snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, d]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OAI/NumberTheory/Transcendence/Geo/Topos/OverSite.lean:123:16: This simp argument is unused:
+  pullback.lift_fst_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OAI/NumberTheory/Transcendence/Geo/Topos/OverSite.lean:151:79: This simp argument is unused:
+  pullback.lift_fst_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8357/8603] Replayed OAI.NumberTheory.Transcendence.Deep.ATower.Finite
+warning: OAI/NumberTheory/Transcendence/Deep/ATower/Finite.lean:98:8: `Module.End.natCast_apply` has been deprecated: Use `natCast_apply_eq_smul` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : NatCast F} {inst_2 : SMul ℕ α}
+    [self : IsNatCastApplyEqSMul F] (n : ℕ) (x : α), ↑n x = n • x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (n : ℕ) (m : M),
+    ↑n m = n • m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.natCast_apply` to `natCast_apply_eq_smul x`).
+warning: OAI/NumberTheory/Transcendence/Deep/ATower/Finite.lean:99:39: `Module.End.natCast_apply` has been deprecated: Use `natCast_apply_eq_smul` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : NatCast F} {inst_2 : SMul ℕ α}
+    [self : IsNatCastApplyEqSMul F] (n : ℕ) (x : α), ↑n x = n • x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (n : ℕ) (m : M),
+    ↑n m = n • m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.natCast_apply` to `natCast_apply_eq_smul x`).
+⚠ [8471/8603] Replayed OAI.NumberTheory.Transcendence.Geo.Log.LogSch
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:620:4: The instance assumption `[HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:623:4: The instance assumption `[HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:626:6: The instance assumption `[HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:629:4: The instance assumption `[HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:634:6: The instance assumption `[HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:639:4: The instance assumption `[HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:722:4: The instance assumption `[Limits.HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Limits.HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/LogSch.lean:727:6: The instance assumption `[Limits.HasPullbacks Scheme]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Limits.HasPullbacks Scheme := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [8543/8603] Replayed OAI.NumberTheory.Transcendence.Geo.Deligne.Site
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/Site.lean:70:4: The instance assumption `[ValDensity]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ValDensity := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [8555/8603] Replayed OAI.NumberTheory.Transcendence.Geo.Smooth.RingBasic
+warning: OAI/NumberTheory/Transcendence/Geo/Smooth/RingBasic.lean:113:25: `AlgHom.coe_ringHom_injective` has been deprecated: Use `AlgHom.toRingHom_injective` instead
+
+Hint: Replace the deprecated name:
+  A̵l̵g̵H̵o̵m̵.̵c̵o̵e̵_̵r̵i̵n̵g̵H̵o̵m̵_̵i̵n̵j̵e̵c̵t̵i̵v̵e̵A̲l̲g̲H̲o̲m̲.̲t̲o̲R̲i̲n̲g̲H̲o̲m̲_̲i̲n̲j̲e̲c̲t̲i̲v̲e̲
+⚠ [8763/9721] Replayed OAI.NumberTheory.Transcendence.Geo.Deligne.Detect
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/Detect.lean:252:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/Detect.lean:319:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/Detect.lean:385:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/Detect.lean:392:8: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [8765/9721] Replayed OAI.NumberTheory.Transcendence.Geo.Deligne.RH
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/RH.lean:47:8: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/RH.lean:83:8: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [8769/9721] Replayed OAI.NumberTheory.Transcendence.Geo.Deligne.ValDetect
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ValDetect.lean:33:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ValDetect.lean:54:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ValDetect.lean:95:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ValDetect.lean:95:6: The instance assumption `[ValDensity]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ValDensity := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ValDetect.lean:113:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ValDetect.lean:113:6: The instance assumption `[ValDensity]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ValDensity := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [8783/9721] Replayed OAI.NumberTheory.Transcendence.Geo.Deligne.ExtendExact
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ExtendExact.lean:63:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ExtendExact.lean:63:6: The instance assumption `[ValDensity]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ValDensity := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ExtendExact.lean:84:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ExtendExact.lean:84:6: The instance assumption `[ValDensity]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ValDensity := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ExtendExact.lean:104:6: The instance assumption `[RatioBlowup]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RatioBlowup := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Deligne/ExtendExact.lean:104:6: The instance assumption `[ValDensity]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ValDensity := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [8825/9721] Replayed OAI.NumberTheory.Transcendence.Geo.Cycle.Chow
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Chow.lean:156:2: `push Not` made no progress at `h✝`
+⚠ [8869/9721] Replayed OAI.NumberTheory.Transcendence.Deep.ProjectiveLine.Line
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Line.lean:240:8: Unused tactic linter: there are no goals left for `rfl`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8983/9721] Replayed OAI.NumberTheory.Transcendence.Geo.Cycle.Betti
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:79:6: The instance assumption `[ProbeDetect]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ProbeDetect := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:87:6: The instance assumption `[CycleBettiBase]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiBase := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:91:6: The instance assumption `[CycleBettiBase]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiBase := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:96:6: The instance assumption `[CycleBettiBase]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiBase := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:104:6: The instance assumption `[CycleBettiBase]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiBase := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:111:6: The instance assumption `[CycleBettiBase]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiBase := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:118:6: The instance assumption `[CycleBettiBase]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiBase := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:122:6: The instance assumption `[CycleBettiBase]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiBase := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Betti.lean:128:6: The instance assumption `[CycleBettiKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : CycleBettiKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9029/9721] Replayed OAI.NumberTheory.Transcendence.Deep.Artin.Arch
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:71:4: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:77:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:80:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:86:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:96:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:106:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:117:7: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:122:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:124:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:127:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:133:7: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:136:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:139:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/Arch.lean:143:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9047/9721] Replayed OAI.NumberTheory.Transcendence.Deep.Artin.EB
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EB.lean:42:4: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EB.lean:59:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EB.lean:63:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EB.lean:107:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EB.lean:142:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9049/9721] Replayed OAI.NumberTheory.Transcendence.Lefschetz.HBFinite
+warning: OAI/NumberTheory/Transcendence/Lefschetz/HBFinite.lean:54:0: The instance assumption `[HBFinite]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HBFinite := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Lefschetz/HBFinite.lean:56:6: The instance assumption `[HBFinite]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HBFinite := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Lefschetz/HBFinite.lean:59:6: The instance assumption `[HBFinite]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HBFinite := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Lefschetz/HBFinite.lean:73:4: The instance assumption `[HBFinite]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HBFinite := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Lefschetz/HBFinite.lean:76:6: The instance assumption `[HBFinite]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HBFinite := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Lefschetz/HBFinite.lean:80:6: The instance assumption `[HBFinite]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HBFinite := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9053/9721] Replayed OAI.NumberTheory.Transcendence.Deep.Artin.BET
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BET.lean:54:8: The instance assumption `[HBFinite]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HBFinite := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BET.lean:95:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BET.lean:98:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BET.lean:102:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BET.lean:105:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9085/9721] Replayed OAI.NumberTheory.Transcendence.Deep.Artin.EBOps
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:36:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:41:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:45:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:53:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:58:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:64:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:64:6: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:69:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:69:6: The instance assumption `[ArtinComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:130:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:137:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:141:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:151:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:160:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:168:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:174:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:182:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:189:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:198:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/EBOps.lean:198:6: The instance assumption `[ArtinComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9087/9721] Replayed OAI.NumberTheory.Transcendence.Deep.Artin.BETOps
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:44:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:50:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:66:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:72:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:77:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:82:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:92:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:97:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:107:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:113:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:120:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:126:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:131:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:136:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:141:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:148:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:153:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:158:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:167:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/Artin/BETOps.lean:176:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9089/9721] Replayed OAI.NumberTheory.Transcendence.MumfordTate.H.AJGeomBETZ
+warning: OAI/NumberTheory/Transcendence/MumfordTate/H/AJGeomBETZ.lean:40:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/MumfordTate/H/AJGeomBETZ.lean:53:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/MumfordTate/H/AJGeomBETZ.lean:61:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9137/9721] Replayed OAI.NumberTheory.Transcendence.Deep.ProjectiveLine.KummerRoot
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/KummerRoot.lean:252:20: `HasEnoughRootsOfUnity.exists_primitiveRoot` has been deprecated: Use `HasEnoughRootsOfUnity.exists_isPrimitiveRoot` instead
+
+Hint: Replace the deprecated name:
+  HasEnoughRootsOfUnity.exists_p̵i̲s̲P̲rimitiveRoot
+⚠ [9195/9721] Replayed OAI.NumberTheory.Transcendence.Arith.Local.Defs
+warning: OAI/NumberTheory/Transcendence/Arith/Local/Defs.lean:172:10: `IntermediateField.le_iff_le` has been deprecated: Use `IntermediateField.le_fixedField_iff_le_fixingSubgroup` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵e̵r̵m̵e̵d̵i̵a̵t̵e̵F̵i̵e̵l̵d̵.̵l̵e̵_̵i̵f̵f̵_̵l̵e̵l̲e̲_̲f̲i̲x̲e̲d̲F̲i̲e̲l̲d̲_̲i̲f̲f̲_̲l̲e̲_̲f̲i̲x̲i̲n̲g̲S̲u̲b̲g̲r̲o̲u̲p̲
+⚠ [9251/9721] Replayed OAI.NumberTheory.Transcendence.Deep.ProjectiveLine.Arch
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:26:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:50:12: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:50:12: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:56:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:56:6: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:61:6: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:61:6: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:68:8: The instance assumption `[EtaleAnFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : EtaleAnFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Arch.lean:68:8: The instance assumption `[ZigComparison]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ZigComparison := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9253/9721] Replayed OAI.NumberTheory.Transcendence.Geo.Cycle.Et
+warning: OAI/NumberTheory/Transcendence/Geo/Cycle/Et.lean:297:6: The instance assumption `[ArtinKit]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : ArtinKit := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [9383/9721] Replayed OAI.NumberTheory.Transcendence.Deep.Primitive.ValSide
+warning: OAI/NumberTheory/Transcendence/Deep/Primitive/ValSide.lean:124:12: This simp argument is unused:
+  pullback.lift_fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OAI/NumberTheory/Transcendence/Deep/Primitive/ValSide.lean:125:12: This simp argument is unused:
+  pullback.lift_snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9523/9721] Replayed OAI.NumberTheory.Transcendence.Arith.Place.Padic
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Padic.lean:127:18: `Submodule.closed_of_finiteDimensional` has been deprecated: Use `Submodule.isClosed_of_finiteDimensional` instead
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Padic.lean:140:28: `FiniteDimensional.complete` has been deprecated: Use `FiniteDimensional.completeSpace` instead
+
+Hint: Replace the deprecated name:
+  FiniteDimensional.completeS̲p̲a̲c̲e̲
+⚠ [9527/9721] Replayed OAI.NumberTheory.Transcendence.Arith.Place.Infinity
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Infinity.lean:34:45: `NumberField.InfinitePlace.Completion.equiv` has been deprecated: `v.Completion` is now an abbreviation for `v.1.Completion`
+⚠ [9531/9721] Replayed OAI.NumberTheory.Transcendence.Arith.Place.Approx
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Approx.lean:268:4: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  count_coeI̲d̲e̲a̲l̲
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Approx.lean:278:4: `FractionalIdeal.spanSingleton_mul_spanSingleton` has been deprecated: use `map_mul`
+⚠ [9736/9929] Replayed OAI.NumberTheory.Transcendence.Arith.Local.Unramified
+warning: OAI/NumberTheory/Transcendence/Arith/Local/Unramified.lean:102:9: `Submodule.le_of_le_smul_of_le_jacobson_bot` has been deprecated: Use `Submodule.le_of_le_smul_of_le_jacobson` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_3} {M : Type u_4} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M] {I : Ideal R}
+    {N N' : Submodule R M}, N'.FG → I ≤ Ring.jacobson R → N' ≤ N ⊔ I • N' → N' ≤ N
+instead of
+  ∀ {R : Type u_3} {M : Type u_4} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M] {I : Ideal R}
+    {N N' : Submodule R M}, N'.FG → I ≤ ⊥.jacobson → N' ≤ N ⊔ I • N' → N' ≤ N
+warning: OAI/NumberTheory/Transcendence/Arith/Local/Unramified.lean:181:2: `IntermediateField.le_iff_le` has been deprecated: Use `IntermediateField.le_fixedField_iff_le_fixingSubgroup` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵e̵r̵m̵e̵d̵i̵a̵t̵e̵F̵i̵e̵l̵d̵.̵l̵e̵_̵i̵f̵f̵_̵l̵e̵l̲e̲_̲f̲i̲x̲e̲d̲F̲i̲e̲l̲d̲_̲i̲f̲f̲_̲l̲e̲_̲f̲i̲x̲i̲n̲g̲S̲u̲b̲g̲r̲o̲u̲p̲
+⚠ [9822/9929] Replayed OAI.NumberTheory.Transcendence.Geo.Smooth.NilLift
+warning: OAI/NumberTheory/Transcendence/Geo/Smooth/NilLift.lean:74:9: `Ideal.mem_jacobson_bot` has been deprecated: Use `Ring.mem_jacobson_iff` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommRing R] {x : R}, x ∈ Ring.jacobson R ↔ ∀ (y : R), IsUnit (x * y + 1)
+instead of
+  ∀ {R : Type u} [inst : CommRing R] {x : R}, x ∈ ⊥.jacobson ↔ ∀ (y : R), IsUnit (x * y + 1)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mem_jacobson_bot` to `Ring.mem_jacobson_iff x`).
+warning: OAI/NumberTheory/Transcendence/Geo/Smooth/NilLift.lean:347:31: This simp argument is unused:
+  pullback.lift_fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9838/9929] Replayed OAI.NumberTheory.Transcendence.Geo.Smooth.Closed
+warning: OAI/NumberTheory/Transcendence/Geo/Smooth/Closed.lean:100:22: `Submodule.le_of_le_smul_of_le_jacobson_bot` has been deprecated: Use `Submodule.le_of_le_smul_of_le_jacobson` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_3} {M : Type u_4} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M] {I : Ideal R}
+    {N N' : Submodule R M}, N'.FG → I ≤ Ring.jacobson R → N' ≤ N ⊔ I • N' → N' ≤ N
+instead of
+  ∀ {R : Type u_3} {M : Type u_4} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M] {I : Ideal R}
+    {N N' : Submodule R M}, N'.FG → I ≤ ⊥.jacobson → N' ≤ N ⊔ I • N' → N' ≤ N
+⚠ [9848/9929] Replayed OAI.NumberTheory.Transcendence.Geo.QC.Finite
+warning: OAI/NumberTheory/Transcendence/Geo/QC/Finite.lean:384:4: `push Not` made no progress on the goal
+⚠ [9854/9929] Replayed OAI.NumberTheory.Transcendence.Geo.Log.Boundary
+warning: OAI/NumberTheory/Transcendence/Geo/Log/Boundary.lean:109:6: The instance assumption `[DivisorFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : DivisorFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Geo/Log/Boundary.lean:117:6: The instance assumption `[DivisorFacts]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : DivisorFacts := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [9926/9929] Built OAI.NumberTheory.Transcendence.Deep.Absolute.PPModel (83s)
+✔ [9928/9929] Built OAI.NumberTheory.Transcendence.Deep.Absolute.PPProjective (909s)
+Build completed successfully (9929 jobs).

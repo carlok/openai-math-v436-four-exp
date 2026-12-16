@@ -1,0 +1,6 @@
+START lean4lean 00:18:45
+START paranoid 00:18:45
+END lean4lean rc=1 3063s: uncaught exception: at OAI.NumberTheory.Transcendence.LoopD.Engine.EngineScales.assemblyStep: (kernel) deep recursion detected, use `set_option maxRecDepth <num>` to increase the limit
+/root/rest2.sh: line 3: 25841 Killed                  "$@" > $R/$n.out 2>&1
+END paranoid rc=137 9326s: 
+REST_DONE
