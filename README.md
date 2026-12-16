@@ -49,8 +49,9 @@ For the other 1,178 modules, added on 16 December 2026, the checks so far are fe
 | Module-by-module build on v4.36.0 (a laptop, against the oleans of the 4,806) | all 5,984 return code 0 |
 | Source scan | as above, file by file |
 | `OAIDiazBridge/SchanuelUnconditional.lean` | compiles in 39 s; all 46 `#print axioms` standard ([`logs/build/schanuel_bridge.log`](logs/build/schanuel_bridge.log)) |
-| Fresh-clone `lake build` of the whole repository | not yet run |
-| Second kernels on the Schanuel export | not yet run |
+| Fresh-clone `lake build` of the whole repository (16 December, rented machine) | return code 0, 30,260 jobs, 75 min |
+| con-leche `--verified` on the export of `SchanuelUnconditional` (995,468 declarations) | accepted, 39 min |
+| con-ron on the same export | no verdict: the rented machine stopped after con-ron had run 2 h 36 min or more without output |
 
 ## What changed from OpenAI's text
 
