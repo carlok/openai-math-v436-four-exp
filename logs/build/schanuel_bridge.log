@@ -1,0 +1,246 @@
+OAIDiazBridge/SchanuelUnconditional.lean:30:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:30:57: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:30:61: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:33:54: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:33:50: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:33:54: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:36:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:36:54: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:36:58: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:39:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:39:54: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:39:58: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:42:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:42:53: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:42:57: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:46:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:46:58: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:46:62: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:50:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:50:55: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:50:59: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:54:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:54:57: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:54:61: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:59:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:59:60: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:59:64: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:76:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:76:60: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:76:64: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:79:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:79:58: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:79:62: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:83:66: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:83:62: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:83:66: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:91:75: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:91:71: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:91:75: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:99:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:99:61: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:99:65: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:102:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:102:55: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:102:59: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:115:60: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:115:56: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:115:60: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:130:73: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:130:69: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:130:73: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:136:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OAIDiazBridge/SchanuelUnconditional.lean:136:64: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:145:72: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:145:68: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:145:72: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:148:72: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:148:68: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:148:72: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:159:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:159:53: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:159:57: warning: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:174:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OAIDiazBridge/SchanuelUnconditional.lean:174:57: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OAIDiazBridge/SchanuelUnconditional.lean:179:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OAIDiazBridge/SchanuelUnconditional.lean:179:66: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OAIDiazBridge.Schanuel.diazModulusConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.algebraicIndependent_of_schanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.logarithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.e_pi_exp_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.e_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.e_add_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.e_mul_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.e_exp_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.pi_exp_pi_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.pi_log_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.e_log_pi_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.five_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.gelfond_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.transcendental_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.recip_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.exp_one_div_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.exp_I_div_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.pi_exp_I_pi_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.sqrt_sq_add_pi_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.sqrt_log_two_sq_add_pi_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.exp_mul_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.two_pow_log_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.exp_pi_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.sq_add_pi_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.log_pi_exp_pi_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.two_pow_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.exp_sq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.diaz_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.exp_I_log_two_sq_div_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.logAlgTilde_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.two_by_two_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.strongFourExponentials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.tower_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.tower_algebraicIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.e_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.cycle_algebraicIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.fixed_point_transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.orbit_trdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.orbit_trdeg_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.schanuel_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.Fork_fork_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.Fork_fork_algebraicIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.Fork_forkG_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.Fork_forkG_algebraicIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.Cycles_cycles_algebraicIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAIDiazBridge.Schanuel.Cycles_fixedPoints_algebraicIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
