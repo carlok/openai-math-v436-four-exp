@@ -75,8 +75,11 @@ lake build
 ```
 
 Two modules need a large machine: `Deep/Absolute/PPOmegaAction` peaks at about 167 GB of memory (52 minutes) and
-`Deep/Absolute/PPProjective` at about 116 GB. Everything else builds in a few GB per job; the largest of the
-Schanuel part, `Schanuel` itself, takes about 3 GB. Our clean build of the four exponentials part, from a fresh
+`Deep/Absolute/PPProjective` at about 116 GB. In our module-by-module build five more went above 15 GB:
+`Geo/Katz/Fiber` (about 54 GB), `Deep/Frob/RelayEval`, `Deep/Relative/Reflect` and `Deep/Absolute/UnitComparison`
+(33 to 36 GB) and `Deep/Relative/ChartModel` (27 GB). Nearly all others need less than 4 GB per job, among them
+`Schanuel` itself with about 3 GB. An earlier version of this page said that everything except the first two builds
+in a few GB; that was wrong. Our clean build of the four exponentials part, from a fresh
 clone, ran on a rented 32-core, 256 GB machine on 16 December 2026: PPProjective 17 min, PPOmegaAction 44 min, the
 rest 19 min, all with return code 0 ([`logs/build/`](logs/build/)). The kernel logs are in
 [`logs/kernels/`](logs/kernels/).
