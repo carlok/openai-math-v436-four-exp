@@ -61,6 +61,11 @@ limit of 8 GiB and no swap (`LEAN_NUM_THREADS=2`, Mathlib from its cache): all 1
 standard axioms ([`logs/build/schanuel_bartra_split_8gb.log`](logs/build/schanuel_bartra_split_8gb.log)). The tree in this repository
 still holds our own split, not his.
 
+On his split the proof of `schanuel` uses 49,648 constants, from 1,574 of the 1,710 modules, and the declarations they come
+from fill 220,202 lines. The proof is organised as 155 statements packaged as Lean propositions, each proved from others
+by a theorem `.holds` or `.assembled`; the longest chain has 18. Our 2,077-module split gives the same 49,648 constants
+([`logs/build/schanuel_declarations.log`](logs/build/schanuel_declarations.log)).
+
 ## What was checked
 
 For the 4,806 modules of the first release, which include the 800 that the two short routes need. The kernel runs

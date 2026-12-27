@@ -1,0 +1,46 @@
+What `schanuel` really uses, read from the compiled files. 27 December 2026.
+
+Trees: Oscar Bartra's split applied to this port at 68ad327 (1,710 modules, `port`) and the 2,077-module split of this
+repository (`port2077`), both built on Lean v4.36.0 in the container runs logged next to this file.
+
+1. Modules and constants, by tools/used.lean of carlok/lab-output-engineering
+   (lake env lean --run used.lean OAI.NumberTheory.Transcendence.Schanuel OAI.NumberTheory.Transcendence.schanuel OAI):
+
+=== port
+checked: proofs loaded for 37649 theorems, missing for 0
+OAI.NumberTheory.Transcendence.schanuel (in OAI.NumberTheory.Transcendence.Schanuel)
+  imported: 1710 modules of OAI
+  used:     1574 modules, 49648 constants
+in a file of its own: 1709 modules, with the imports
+  import OAI.NumberTheory.Transcendence.Schanuel.Proof
+used modules with the most unused imports:
+  OAI.NumberTheory.Transcendence.Arcs.Scene: 4 of 4; without them 1700 modules are left
+  OAI.NumberTheory.Transcendence.MixedTate.Elliptic.MCurveTorsion: 3 of 5; without them 1687 modules are left
+  OAI.NumberTheory.Transcendence.Shared.TensorPoly: 3 of 4; without them 1683 modules are left
+  OAI.NumberTheory.Transcendence.Deep.Et.EtO: 2 of 4; without them 1680 modules are left
+  OAI.NumberTheory.Transcendence.MixedTate.Elliptic.MCurveWeak: 2 of 3; without them 1680 modules are left
+rc 0 in 137 s
+=== port2077
+checked: proofs loaded for 37649 theorems, missing for 0
+OAI.NumberTheory.Transcendence.schanuel (in OAI.NumberTheory.Transcendence.Schanuel)
+  imported: 2077 modules of OAI
+  used:     1573 modules, 49648 constants
+in a file of its own: 2076 modules, with the imports
+  import OAI.NumberTheory.Transcendence.Schanuel.Proof
+used modules with the most unused imports:
+  OAI.NumberTheory.Transcendence.PadicLogarithms.Theorems: 29 of 62; without them 1996 modules are left
+  OAI.NumberTheory.Transcendence.Proofs.PeriodComparisonEstimates: 13 of 15; without them 1900 modules are left
+  OAI.NumberTheory.Transcendence.Proofs.ExponentialAndLogarithmIndependence: 8 of 37; without them 1893 modules are left
+  OAI.NumberTheory.Transcendence.Arcs.Scene: 4 of 4; without them 1883 modules are left
+  OAI.NumberTheory.Transcendence.Shared.TensorPoly: 3 of 4; without them 1879 modules are left
+rc 0 in 31 s
+
+2. Lines. A second tool follows the same closure and prints, for each of the 49648 constants, its module and the line
+   range stored in the .olean. The union of those ranges is 220,202 lines (of 373,463 lines in the 1,574 modules used).
+
+3. Statements. The proof is organised as propositions X (Lean `Prop`s such as `Exponential.LogAI` or
+   `Schanuel.NoCounterexample`), each proved by a theorem `X.holds` or `X.assembled` from other such propositions.
+   Among the constants used there are 155 of them. An edge X -> Y means that the proof of X reaches the proof of Y
+   without passing through the proof of a third one. There are 255 edges, and the longest chain has 18 statements.
+   `schanuel` uses one of them directly, `Schanuel.Conjecture`, which is proved from `Exponential.LogAI` and
+   `Schanuel.NoCounterexample`.
