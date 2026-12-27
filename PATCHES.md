@@ -9,7 +9,7 @@ are OpenAI's text byte for byte.
 `MixedTate.Obstruction.Relay.Principle.assembled` from `Proofs/JointPeriods` and `Curves.Line.PathSheets.assembled` from
 `Proofs/ExponentialPi`. Those two files now import it, and `Schanuel/Proof` imports it instead of them. With that,
 `Schanuel` needs 2,077 modules instead of 5,984. The idea of looking for such an import is
-[Os](https://github.com/obartra)'s ([gist](https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7)).
+[Oscar Bartra](https://github.com/obartra)'s ([gist](https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7)).
 
 The statement files at the top of the chain are OpenAI's text unchanged: `MixedTate/FourSpec` and
 `MixedTate/Four`, and `Proofs/JointPeriods` apart from the theorem that moved. Below them, some statements had to change spelling, because Mathlib

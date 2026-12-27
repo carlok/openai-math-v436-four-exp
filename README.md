@@ -16,7 +16,7 @@ theorem OAIDiazBridge.diaz (u : ℂ) (hu : u ≠ 0) (hn : IsAlgebraic ℚ ((‖u
 **[`OAIDiazBridge/Unconditional.lean`](OAIDiazBridge/Unconditional.lean)** gets the same theorem, as
 `Diaz.DiazModulusConjecture`, through the strong four exponentials theorem. It needs 800 of the modules. Until
 27 December 2026 it imported `Proofs/JointPeriods`, and with it 4,806 modules, among them the file that takes 167 GB.
-[Os](https://github.com/obartra) saw that this import serves one short step
+[Oscar Bartra](https://github.com/obartra) saw that this import serves one short step
 ([gist](https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7)). Both files use that shortcut.
 
 **[`OAIDiazBridge/SchanuelUnconditional.lean`](OAIDiazBridge/SchanuelUnconditional.lean)** uses OpenAI's
@@ -36,7 +36,7 @@ claim; whether that proof is right is a question for its readers and for the ker
 
 In OpenAI's tree `schanuel` imports all 5,984 modules, among them the file that takes 167 GB. Its proof uses constants
 from 1,574 of them, and from none of the seven large files listed under [Building](#building).
-[Os](https://github.com/obartra)'s observation about the four exponentials holds here too: `Schanuel/Proof` imports `Proofs/JointPeriods` for one of its 73 theorems, and
+[Oscar Bartra](https://github.com/obartra)'s observation about the four exponentials holds here too: `Schanuel/Proof` imports `Proofs/JointPeriods` for one of its 73 theorems, and
 `Proofs/ExponentialPi` for one of its 59.
 
 Here those two theorems are in a file of their own,
@@ -52,6 +52,10 @@ they come from import it, so nothing is stated twice and nothing is lost.
 Memory and time are the records of our module-by-module port. They were measured on different machines, so read them as sizes
 and not as benchmarks. The counts can be checked with
 [`tools/used.lean`](https://github.com/carlok/lab-output-engineering/blob/main/tools/used.lean) in lab-output-engineering.
+
+On the same day Oscar Bartra published a [better split](https://gist.github.com/obartra/f336f76c945e8437eb6fda6e58293f97) of OpenAI's tree:
+1,711 modules, 411,551 lines, and no process above 5.2 GiB on a machine with 8 GB. The patch applies to the port here too; we have not
+compiled it on Lean v4.36 yet.
 
 ## What was checked
 
@@ -115,7 +119,7 @@ lake build OAIDiazBridge.SchanuelUnconditional               # Schanuel and what
 lake build                                                   # everything, 5,985 modules
 ```
 
-The Diaz part needs no large machine. Os built the same route on OpenAI's own tree in 39 minutes with 2 cores
+The Diaz part needs no large machine. Oscar Bartra built the same route on OpenAI's own tree in 39 minutes with 2 cores
 and 8 GB of memory. For Schanuel, `Geo/Deligne/AlgHodge` needs about 11.2 GB, and four more files need between 4.7 and 7.5 GB.
 The rest of this section is about the whole tree.
 
