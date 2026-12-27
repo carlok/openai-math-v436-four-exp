@@ -20,7 +20,7 @@ theorem OAIDiazBridge.diaz (u : ℂ) (hu : u ≠ 0) (hn : IsAlgebraic ℚ ((‖u
 ([gist](https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7)). Both files use that shortcut.
 
 **[`OAIDiazBridge/SchanuelUnconditional.lean`](OAIDiazBridge/SchanuelUnconditional.lean)** uses OpenAI's
-`schanuel`. It takes every theorem of the Diaz library's `SchanuelConsequences.lean` and `ExpDynamics.lean` that
+`schanuel`, which needs 2,077 of the modules here (see [below](#schanuel-without-the-large-files)). It takes every theorem of the Diaz library's `SchanuelConsequences.lean` and `ExpDynamics.lean` that
 assumes `(hS : SchanuelConjecture)`, 45 of them, and states and proves each one without that hypothesis. Among them:
 e and π are algebraically independent; e + π and eπ are transcendental; so are e^(π²) and 2^π; e and e^e are
 algebraically independent, and so are the towers e, e^e, e^(e^e), …; the strong four exponentials conjecture; and
@@ -31,6 +31,27 @@ Every theorem in the three files prints `[propext, Classical.choice, Quot.sound]
 
 The mathematics is OpenAI's. Nothing here reviews their paper. "Follows in Lean from OpenAI's proof" is the
 claim; whether that proof is right is a question for its readers and for the kernels below.
+
+## Schanuel without the large files
+
+In OpenAI's tree `schanuel` imports all 5,984 modules, among them the file that takes 167 GB. Its proof uses constants
+from 1,574 of them, and from none of the seven large files listed under [Building](#building).
+[Os](https://github.com/obartra)'s observation about the four exponentials holds here too: `Schanuel/Proof` imports `Proofs/JointPeriods` for one of its 73 theorems, and
+`Proofs/ExponentialPi` for one of its 59.
+
+Here those two theorems are in a file of their own,
+[`Proofs/SchanuelInputs.lean`](OAI/NumberTheory/Transcendence/Proofs/SchanuelInputs.lean), word for word. The two files
+they come from import it, so nothing is stated twice and nothing is lost.
+
+| | Modules | Lines | Largest file | Compile time, one file after another |
+|:--|--:|--:|--:|--:|
+| `Schanuel`, OpenAI's imports | 5,984 | 1,410,315 | 167 GB | 11.5 h |
+| `Schanuel`, here | 2,077 | 510,287 | 11.2 GB | 3 h |
+| `OAIDiazBridge/Short` | 798 | 224,242 | 1.9 GB | 1.1 h |
+
+Memory and time are the records of our module-by-module port. They were measured on different machines, so read them as sizes
+and not as benchmarks. The counts can be checked with
+[`tools/used.lean`](https://github.com/carlok/lab-output-engineering/blob/main/tools/used.lean) in lab-output-engineering.
 
 ## What was checked
 
@@ -54,6 +75,11 @@ On 27 December 2026 `Short.lean` and the new `Unconditional.lean` were compiled 
 files: return code 0, standard axioms ([`logs/build/short_bridges.log`](logs/build/short_bridges.log)). A build of the
 800 modules alone from a fresh clone has not been run yet.
 
+The split for Schanuel was checked in the same way on the same day: the four files it touches, `Schanuel` and
+`OAIDiazBridge/SchanuelUnconditional.lean` compile against the port's compiled files, and all of it has standard axioms only
+([`logs/build/schanuel_split.log`](logs/build/schanuel_split.log)). A build of the 2,077 modules from a fresh clone has not
+been run yet, and the kernel runs in the tables are from before the split.
+
 For the other 1,178 modules, added on 16 December 2026, the checks so far are fewer:
 
 | Check | Outcome |
@@ -67,9 +93,10 @@ For the other 1,178 modules, added on 16 December 2026, the checks so far are fe
 
 ## What changed from OpenAI's text
 
-[`PATCHES.md`](PATCHES.md) lists the 557 files that differ, each with its own "Modified by Claude (Anthropic)" line,
-and says which part each belongs to. The other 5,427 are byte for byte OpenAI's. The statement files at the top of
-the chains (`MixedTate/FourSpec`, `MixedTate/Four`, `Proofs/JointPeriods`, `Schanuel`) are unchanged. Other statement
+[`PATCHES.md`](PATCHES.md) lists the 560 files that differ, each with its own "Modified by Claude (Anthropic)" line,
+and says which part each belongs to. The other 5,424 are byte for byte OpenAI's, and one file is added, `Proofs/SchanuelInputs`.
+The statement files at the top of the chains (`MixedTate/FourSpec`, `MixedTate/Four`, `Schanuel`) are unchanged.
+`Proofs/JointPeriods` has lost the theorem that moved, and is otherwise unchanged. Other statement
 changes are spellings that the newer Mathlib forces: most often a loop written as an element of `FundamentalGroup`
 now needs `.toPath` or `FundamentalGroup.fromPath`, because `FundamentalGroup` is now an `End` structure.
 
@@ -84,11 +111,13 @@ toolchain reject it, because they type a `have` by its value
 ```bash
 lake exe cache get
 lake build OAIDiazBridge.Short OAIDiazBridge.Unconditional   # Diaz only, 800 modules
-lake build                                                   # everything, 5,984 modules
+lake build OAIDiazBridge.SchanuelUnconditional               # Schanuel and what follows from it, 2,077 modules
+lake build                                                   # everything, 5,985 modules
 ```
 
 The Diaz part needs no large machine. Os built the same route on OpenAI's own tree in 39 minutes with 2 cores
-and 8 GB of memory. The rest of this section is about the whole tree.
+and 8 GB of memory. For Schanuel, `Geo/Deligne/AlgHodge` needs about 11.2 GB, and four more files need between 4.7 and 7.5 GB.
+The rest of this section is about the whole tree.
 
 Two modules need a large machine: `Deep/Absolute/PPOmegaAction` peaks at about 167 GB of memory (52 minutes) and
 `Deep/Absolute/PPProjective` at about 116 GB. In our module-by-module build five more went above 15 GB:

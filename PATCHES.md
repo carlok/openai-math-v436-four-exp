@@ -1,12 +1,18 @@
 # Patches
 
-557 of the 5,984 files differ from openai/math `0a7d702`. Each one has a comment line under `module` that
+560 of the 5,984 files differ from openai/math `0a7d702`, 557 for the new version and three for the split below. Each one has a comment line under `module` that
 starts "Modified by Claude (Anthropic)". The column "lines" counts the lines changed or added, not including that
-comment line (1736 in all). Module names are relative to `OAI.NumberTheory.Transcendence`. The other 5,427 files
+comment line (1736 in all, without the split). Module names are relative to `OAI.NumberTheory.Transcendence`. The other 5,424 files
 are OpenAI's text byte for byte.
 
-The statement files at the top of the chain are OpenAI's text unchanged: `MixedTate/FourSpec`,
-`MixedTate/Four` and `Proofs/JointPeriods`. Below them, some statements had to change spelling, because Mathlib
+**The split of 27 December 2026.** `Proofs/SchanuelInputs.lean` is new. It holds two theorems, moved word for word:
+`MixedTate.Obstruction.Relay.Principle.assembled` from `Proofs/JointPeriods` and `Curves.Line.PathSheets.assembled` from
+`Proofs/ExponentialPi`. Those two files now import it, and `Schanuel/Proof` imports it instead of them. With that,
+`Schanuel` needs 2,077 modules instead of 5,984. The idea of looking for such an import is
+[Os](https://github.com/obartra)'s ([gist](https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7)).
+
+The statement files at the top of the chain are OpenAI's text unchanged: `MixedTate/FourSpec` and
+`MixedTate/Four`, and `Proofs/JointPeriods` apart from the theorem that moved. Below them, some statements had to change spelling, because Mathlib
 changed between v4.34 and v4.36:
 - `CategoryTheory.End` and `Aut` became structures, so an endomorphism used as a morphism is written `f.asHom`
   (or `.asIso`, `End.of`, `.toPath` for fundamental groups);

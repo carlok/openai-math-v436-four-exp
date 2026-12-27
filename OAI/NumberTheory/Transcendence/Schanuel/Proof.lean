@@ -1,11 +1,11 @@
 module
+-- Modified by Claude (Anthropic): imports `Proofs/SchanuelInputs` in place of `Proofs/ExponentialPi` and `Proofs/JointPeriods`
 
 import OAI.NumberTheory.Transcendence.PadicLogarithms.Theorems
 import OAI.NumberTheory.Transcendence.Proofs.CurvePeriodFoundations
 import OAI.NumberTheory.Transcendence.Proofs.ExponentialAndLogarithmIndependence
-import OAI.NumberTheory.Transcendence.Proofs.ExponentialPi
-import OAI.NumberTheory.Transcendence.Proofs.JointPeriods
 import OAI.NumberTheory.Transcendence.Proofs.PeriodComparisonEstimates
+import OAI.NumberTheory.Transcendence.Proofs.SchanuelInputs
 
 public import OAI.NumberTheory.Transcendence.Schanuel.Statement
 public import OAI.NumberTheory.Transcendence.Schanuel.Meromorphic.Transport

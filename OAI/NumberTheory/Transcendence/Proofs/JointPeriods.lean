@@ -1,5 +1,7 @@
 module
+-- Modified by Claude (Anthropic): one theorem moved to `Proofs/SchanuelInputs`, so that `Schanuel/Proof` need not import this file
 
+public import OAI.NumberTheory.Transcendence.Proofs.SchanuelInputs
 public import OAI.NumberTheory.Transcendence.Deep.Weil.CurveTrace
 public import OAI.NumberTheory.Transcendence.Geo.RET.Spec
 public import OAI.NumberTheory.Transcendence.Groups.Quiver.Defs
@@ -572,10 +574,6 @@ theorem OAI.NumberTheory.Transcendence.MixedTate.NormalizedTheorem.assembled :
     (@OAI.NumberTheory.Transcendence.RealizationTheory.assembled)
     (@OAI.NumberTheory.Transcendence.MixedTate.OneKummerTheory.assembled)
     (@OAI.NumberTheory.Transcendence.MixedTate.OneGeneric.assembled)
-
-theorem OAI.NumberTheory.Transcendence.MixedTate.Obstruction.Relay.Principle.assembled :
-    OAI.NumberTheory.Transcendence.MixedTate.Obstruction.Relay.Principle :=
-  @OAI.NumberTheory.Transcendence.MixedTate.Obstruction.Relay.assemblyStep
 
 theorem OAI.NumberTheory.Transcendence.MixedTate.Obstruction.Lift.Criterion.assembled :
     OAI.NumberTheory.Transcendence.MixedTate.Obstruction.Lift.Criterion :=

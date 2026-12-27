@@ -1,5 +1,7 @@
 module
+-- Modified by Claude (Anthropic): one theorem moved to `Proofs/SchanuelInputs`, so that `Schanuel/Proof` need not import this file
 
+public import OAI.NumberTheory.Transcendence.Proofs.SchanuelInputs
 public import OAI.NumberTheory.Transcendence.Arith.Gauge.AbsoluteClip
 public import OAI.NumberTheory.Transcendence.Arith.Scale.Defs
 public import OAI.NumberTheory.Transcendence.Curves.Paths.Sheets
@@ -368,12 +370,6 @@ theorem OAI.NumberTheory.Transcendence.Exponential.Transport.Transfer.assembled 
   @OAI.NumberTheory.Transcendence.Exponential.Transport.Transfer.assemblyStep
     (@OAI.NumberTheory.Transcendence.Exponential.Transport.CenterSupply.assembled)
     (@OAI.NumberTheory.Transcendence.Exponential.Transport.NoPlay.assembled)
-
-theorem OAI.NumberTheory.Transcendence.Curves.Line.PathSheets.assembled :
-    OAI.NumberTheory.Transcendence.Curves.Line.PathSheets :=
-  @OAI.NumberTheory.Transcendence.Curves.Line.PathSheets.assemblyStep
-    (@OAI.NumberTheory.Transcendence.Curves.CurveComponents.assembled)
-    (@OAI.NumberTheory.Transcendence.Curves.ProGalois.assembled)
 
 theorem OAI.NumberTheory.Transcendence.Exponential.Transport.Loop.Facts.assembled :
     OAI.NumberTheory.Transcendence.Exponential.Transport.Loop.Facts :=

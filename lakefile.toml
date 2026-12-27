@@ -10,7 +10,7 @@ name = "Diaz"
 git = "https://github.com/carlok/diaz-modulus-lean.git"
 rev = "f3e3eec0ebb6d6fbcee448bf7391694f316a1720"
 
-# All 5,984 modules of openai/math (0a7d702) under OAI/, ported to v4.36.
+# All 5,984 modules of openai/math (0a7d702) under OAI/, ported to v4.36, and Proofs/SchanuelInputs.
 [[lean_lib]]
 name = "OAI"
 globs = ["OAI.+"]
