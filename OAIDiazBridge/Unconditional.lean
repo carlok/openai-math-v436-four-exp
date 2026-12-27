@@ -5,7 +5,7 @@ import OAI.NumberTheory.Transcendence.Proofs.ExponentialAndLogarithmIndependence
 /-! Diaz's modulus conjecture, unconditionally, from OpenAI's proof of the four exponentials
 conjecture (openai/math @ 0a7d702, Apache-2.0, ported to Lean/Mathlib v4.36).
 The four exponentials theorem is OpenAI's one-line step from `LogAI`, taken here directly and not from
-`Proofs/JointPeriods`, which imports 4,000 modules more. Os (GitHub: obartra) noticed this:
+`Proofs/JointPeriods`, which imports 4,000 modules more. Oscar Bartra (GitHub: obartra) noticed this:
 https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7
 Written by Claude (Anthropic). -/
 namespace OAIDiazBridge

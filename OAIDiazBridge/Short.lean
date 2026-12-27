@@ -8,7 +8,7 @@ If `exp u` were algebraic, so would be `exp ū`. Either `u` and `ū` are linearl
 algebraically independent, against `u ū = |u|²`; or `u` is algebraic, against `LogAI` for `u` alone.
 
 This file does not import the Diaz library. It needs 800 of the 5,984 OAI modules, because it goes to `LogAI`
-directly and not through `Proofs/JointPeriods`. Os (GitHub: obartra) noticed that shortcut, for four exponentials:
+directly and not through `Proofs/JointPeriods`. Oscar Bartra (GitHub: obartra) noticed that shortcut, for four exponentials:
 https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7
 Written by Claude (Anthropic). -/
 
