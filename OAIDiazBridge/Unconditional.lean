@@ -1,9 +1,12 @@
 import Diaz.SFE
 import OAI.NumberTheory.Transcendence.MixedTate.FourSpec
-import OAI.NumberTheory.Transcendence.Proofs.JointPeriods
+import OAI.NumberTheory.Transcendence.MixedTate.Four
+import OAI.NumberTheory.Transcendence.Proofs.ExponentialAndLogarithmIndependence
 /-! Diaz's modulus conjecture, unconditionally, from OpenAI's proof of the four exponentials
 conjecture (openai/math @ 0a7d702, Apache-2.0, ported to Lean/Mathlib v4.36).
-The bridge lemmas are those of `Bridge.lean`, repeated here so this file stands alone.
+The four exponentials theorem is OpenAI's one-line step from `LogAI`, taken here directly and not from
+`Proofs/JointPeriods`, which imports 4,000 modules more. Os (GitHub: obartra) noticed this:
+https://gist.github.com/obartra/a2bdf4de217270dd7434cbbea6e8fea7
 Written by Claude (Anthropic). -/
 namespace OAIDiazBridge
 
@@ -53,7 +56,7 @@ theorem sfe_of_fourExponentials (h : OAI.NumberTheory.Transcendence.MixedTate.Fo
 
 /-- The strong four exponentials statement Diaz uses, with no hypothesis. -/
 theorem strongFourExponentials : Diaz.StrongFourExponentials :=
-  sfe_of_fourExponentials OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled
+  sfe_of_fourExponentials (MixedTate.FourExponentials.assemblyStep Exponential.LogAI.assembled.{0})
 
 /-- Diaz's modulus conjecture, with no hypothesis. -/
 theorem diazModulusConjecture : Diaz.DiazModulusConjecture :=

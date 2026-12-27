@@ -15,7 +15,7 @@ rev = "f3e3eec0ebb6d6fbcee448bf7391694f316a1720"
 name = "OAI"
 globs = ["OAI.+"]
 
-# Diaz's modulus conjecture from OpenAI's four exponentials theorem, and the Diaz library's Schanuel consequences.
+# Diaz's modulus conjecture by two short routes, and the Diaz library's Schanuel consequences.
 [[lean_lib]]
 name = "OAIDiazBridge"
-roots = ["OAIDiazBridge.Unconditional", "OAIDiazBridge.SchanuelUnconditional"]
+roots = ["OAIDiazBridge.Short", "OAIDiazBridge.Unconditional", "OAIDiazBridge.SchanuelUnconditional"]

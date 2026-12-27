@@ -1,0 +1,5 @@
+27 December 2026, Lean v4.36.0, laptop, against the compiled files of the port
+OAIDiazBridge/Short.lean: rc=0
+'OAIDiazBridge.diaz' depends on axioms: [propext, Classical.choice, Quot.sound]
+OAIDiazBridge/Unconditional.lean: rc=0
+'OAIDiazBridge.diazModulusConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
