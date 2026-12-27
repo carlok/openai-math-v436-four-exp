@@ -46,7 +46,7 @@ they come from import it, so nothing is stated twice and nothing is lost.
 | | Modules | Lines | Largest file | Compile time, one file after another |
 |:--|--:|--:|--:|--:|
 | `Schanuel`, OpenAI's imports | 5,984 | 1,410,315 | 167 GB | 11.5 h |
-| `Schanuel`, here | 2,077 | 510,287 | 11.2 GB | 3 h |
+| `Schanuel`, here | 2,077 | 510,287 | 11.2 GB in the port's record, 15.2 GiB in the container run below | 3 h in the port's record, 1 h 34 min in the container run |
 | `OAIDiazBridge/Short` | 798 | 224,242 | 1.9 GB | 1.1 h |
 
 Memory and time are the records of our module-by-module port. They were measured on different machines, so read them as sizes
@@ -85,8 +85,11 @@ files: return code 0, standard axioms ([`logs/build/short_bridges.log`](logs/bui
 
 The split for Schanuel was checked in the same way on the same day: the four files it touches, `Schanuel` and
 `OAIDiazBridge/SchanuelUnconditional.lean` compile against the port's compiled files, and all of it has standard axioms only
-([`logs/build/schanuel_split.log`](logs/build/schanuel_split.log)). A build of the 2,077 modules from a fresh clone has not
-been run yet, and the kernel runs in the tables are from before the split.
+([`logs/build/schanuel_split.log`](logs/build/schanuel_split.log)). On 27 December 2026 the 2,077 modules were
+compiled from source in a container with no network, a memory limit of 16 GiB and no swap (`LEAN_NUM_THREADS=2`, Mathlib from its
+cache): all of them in 50 min 38 s, nothing killed for memory, `schanuel` on the three standard axioms
+([`logs/build/schanuel_2077_16gb.log`](logs/build/schanuel_2077_16gb.log)). It is a tight fit: `Geo/Deligne/AlgHodge` alone reached
+15.2 GiB resident, 13.8 GiB of it anonymous, and the container ran at its limit. The kernel runs in the tables are from before the split.
 
 For the other 1,178 modules, added on 16 December 2026, the checks so far are fewer:
 
@@ -124,7 +127,7 @@ lake build                                                   # everything, 5,985
 ```
 
 The Diaz part needs no large machine. Oscar Bartra built the same route on OpenAI's own tree in 39 minutes with 2 cores
-and 8 GB of memory. For Schanuel, `Geo/Deligne/AlgHodge` needs about 11.2 GB, and four more files need between 4.7 and 7.5 GB.
+and 8 GB of memory. For Schanuel as split here, `Geo/Deligne/AlgHodge` took about 11.2 GB in the port's own record and 15.2 GiB resident in the container run of 27 December; `Geo/Topos/Rpush` and `Geo/Log/DR` took 7.8 and 6.9 GiB there, and four more files between 4.0 and 5.0 GiB. So this split fits in 16 GiB with little to spare (smaller limits were not tried); Oscar Bartra's split above fits in 8.
 The rest of this section is about the whole tree.
 
 Two modules need a large machine: `Deep/Absolute/PPOmegaAction` peaks at about 167 GB of memory (52 minutes) and

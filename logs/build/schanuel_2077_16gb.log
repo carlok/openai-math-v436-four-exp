@@ -1,0 +1,24 @@
+Schanuel from the split in this repository (99d5a45): 2,077 modules.
+27 December 2026. Podman container on an Apple-silicon laptop (VM with 11 CPUs), Linux aarch64, Lean v4.36.0.
+Mathlib v4.36.0 from its cache; the 2,077 files compiled from source.
+podman run --network none --memory 16g --memory-swap 16g, LEAN_NUM_THREADS=2, lake build OAI.NumberTheory.Transcendence.Schanuel
+The container peak equals the limit: the cgroup counts file cache too, and it was reclaimed; nothing was killed.
+
+--- container output
+limit 17179869184 bytes, swap 0, threads 2, start 2026-12-27T16:15:31Z
+rc 0, wall 3038 s, container peak 17179869184 bytes
+oom_kill 0
+compiled 2077 of 2077 modules
+OAI.NumberTheory.Transcendence.schanuel : ∀ (n : ℕ) (z : Fin n → ℂ),
+  LinearIndependent ℚ z → ↑n ≤ Algebra.trdeg ℚ ↥(IntermediateField.adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
+'OAI.NumberTheory.Transcendence.schanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- peak memory of single Lean processes, resident (VmHWM) and anonymous (RssAnon), sampled every 2 s; 1410 of 2,077 files were caught
+15.16 GiB resident, 13.81 GiB anonymous  OAI/NumberTheory/Transcendence/Geo/Deligne/AlgHodge.lean
+ 7.75 GiB resident,  6.85 GiB anonymous  OAI/NumberTheory/Transcendence/Geo/Topos/Rpush.lean
+ 6.90 GiB resident,  5.64 GiB anonymous  OAI/NumberTheory/Transcendence/Geo/Log/DR.lean
+ 4.95 GiB resident,  3.90 GiB anonymous  OAI/NumberTheory/Transcendence/Geo/Log/Space.lean
+ 4.88 GiB resident,  3.80 GiB anonymous  OAI/NumberTheory/Transcendence/Geo/Log/Subtheory.lean
+ 4.04 GiB resident,  2.65 GiB anonymous  OAI/NumberTheory/Transcendence/Geo/Log/Constants.lean
+ 4.00 GiB resident,  2.66 GiB anonymous  OAI/NumberTheory/Transcendence/Geo/Deligne/LerayTest.lean
+ 2.80 GiB resident,  0.30 GiB anonymous  OAI/NumberTheory/Transcendence/Schanuel.lean
