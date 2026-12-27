@@ -1,0 +1,23 @@
+Schanuel from Oscar Bartra's split (gist f336f76c945e8437eb6fda6e58293f97) applied to this port at 68ad327: 1,710 modules.
+27 December 2026. Podman container on an Apple-silicon laptop (VM with 11 CPUs), Linux aarch64, Lean v4.36.0.
+Mathlib v4.36.0 from its cache; the 1,710 files compiled from source.
+podman run --network none --memory 8g --memory-swap 8g, LEAN_NUM_THREADS=2, lake build OAI.NumberTheory.Transcendence.Schanuel
+
+--- container output
+limit 8589934592 bytes, swap 0, threads 2, start 2026-12-27T15:53:30Z
+rc 0, wall 1168 s, container peak 7169286144 bytes
+oom_kill 0
+compiled 1710 of 1710 modules
+OAI.NumberTheory.Transcendence.schanuel : ∀ (n : ℕ) (z : Fin n → ℂ),
+  LinearIndependent ℚ z → ↑n ≤ Algebra.trdeg ℚ ↥(IntermediateField.adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
+'OAI.NumberTheory.Transcendence.schanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- peak resident memory of single Lean processes (VmHWM, sampled every 2 s; 1009 of 1,710 files were caught)
+ 2.93 GiB  OAI/NumberTheory/Transcendence/Schanuel/Orbit/Comparison.lean
+ 2.88 GiB  OAI/NumberTheory/Transcendence/Schanuel/Orbit/IntegerBounds.lean
+ 2.83 GiB  OAI/NumberTheory/Transcendence/Schanuel/PolynomialGap/Index.lean
+ 2.77 GiB  OAI/NumberTheory/Transcendence/MumfordTate/Spec/General.lean
+ 2.73 GiB  OAI/NumberTheory/Transcendence/MumfordTate/Spec/VeryGeneral.lean
+ 1.84 GiB  OAI/NumberTheory/Transcendence/Schanuel/EllipticReturn/HalfPeriod.lean
+ 1.83 GiB  OAI/NumberTheory/Transcendence/Schanuel.lean
+ 1.82 GiB  OAI/NumberTheory/Transcendence/MixedTate/Elliptic/MCurveDisks.lean

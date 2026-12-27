@@ -54,8 +54,12 @@ and not as benchmarks. The counts can be checked with
 [`tools/used.lean`](https://github.com/carlok/lab-output-engineering/blob/main/tools/used.lean) in lab-output-engineering.
 
 On the same day Oscar Bartra published a [better split](https://gist.github.com/obartra/f336f76c945e8437eb6fda6e58293f97) of OpenAI's tree:
-1,711 modules, 411,551 lines, and no process above 5.2 GiB on a machine with 8 GB. The patch applies to the port here too; we have not
-compiled it on Lean v4.36 yet.
+1,711 modules, 411,551 lines, and no process above 5.2 GiB on a machine with 8 GB. The patch applies to the port here too, where it
+gives 1,710 modules. On 27 December 2026 we compiled those from source on Lean v4.36.0 in a container with no network, a memory
+limit of 8 GiB and no swap (`LEAN_NUM_THREADS=2`, Mathlib from its cache): all 1,710 modules in 19 min 28 s, nothing killed for memory,
+6.68 GiB at the peak for the whole container, 2.93 GiB for the largest Lean process the sampler saw, and `schanuel` on the three
+standard axioms ([`logs/build/schanuel_bartra_split_8gb.log`](logs/build/schanuel_bartra_split_8gb.log)). The tree in this repository
+still holds our own split, not his.
 
 ## What was checked
 
